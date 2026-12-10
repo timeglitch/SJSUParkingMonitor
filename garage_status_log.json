@@ -181410,5 +181410,12 @@
     "West": "Not found",
     "North": "Not found",
     "South Campus": "Not found"
+  },
+  {
+    "timestamp": "2026-12-10 14:00:14",
+    "South": "59",
+    "West": "61",
+    "North": "71",
+    "South Campus": "0"
   }
 ]
