@@ -194605,5 +194605,12 @@
     "West": "4",
     "North": "6",
     "South Campus": "6"
+  },
+  {
+    "timestamp": "2026-12-23 16:20:15",
+    "South": "6",
+    "West": "4",
+    "North": "5",
+    "South Campus": "4"
   }
 ]
